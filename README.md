@@ -1,6 +1,6 @@
 # sum combination checker
 
-A small C++ program that "cracks" a vector by testing every pair of elements to find the ones that add up to a target sum. Every attempt is printed, to give it a hacker-style scan log.
+A small C++ program that "cracks" a vector by testing every pair of elements to find the ones that add up to a target sum. It will show the valid and invalid pairs.
 
 ## How it works
 
